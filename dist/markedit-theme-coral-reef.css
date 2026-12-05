@@ -28,6 +28,7 @@
     --coral-reef-selection: #b3d7ff;
     --coral-reef-caret: #007aff;
     --coral-reef-active-line: #d9f1ee;
+    --coral-reef-inline-code-background: rgba(155, 184, 193, 0.2);
     --coral-reef-invisibles: #9eadad;
     --coral-reef-inserted: #008548;
     --coral-reef-deleted: #c72422;
@@ -52,6 +53,7 @@
     --coral-reef-selection: #3f638b;
     --coral-reef-caret: #007aff;
     --coral-reef-active-line: #0a3a37;
+    --coral-reef-inline-code-background: rgba(67, 120, 180, 0.2);
     --coral-reef-invisibles: #708984;
     --coral-reef-inserted: #00de75;
     --coral-reef-deleted: #ff8c7f;
@@ -107,7 +109,7 @@
   --markedit-markdown-link-destination-color: var(--coral-reef-link);
   --markedit-markdown-inline-code-color: var(--coral-reef-string);
   --markedit-markdown-inline-code-text-shadow: none;
-  --markedit-markdown-inline-code-background-color: var(--coral-reef-active-line);
+  --markedit-markdown-inline-code-background-color: var(--coral-reef-inline-code-background);
   --markedit-markdown-divider-color: var(--coral-reef-invisibles);
   --markedit-markdown-divider-text-shadow: none;
   --markedit-markdown-code-info-color: var(--coral-reef-comment);

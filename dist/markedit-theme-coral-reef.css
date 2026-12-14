@@ -80,7 +80,6 @@
   --markedit-gutter-color: var(--coral-reef-comment);
   --markedit-gutter-background-color: var(--coral-reef-background);
   --markedit-gutter-active-color: var(--coral-reef-text);
-  --markedit-gutter-active-background-color: var(--coral-reef-active-line);
   --markedit-fold-color: var(--coral-reef-comment);
   --markedit-fold-placeholder-background-color: transparent;
   --markedit-invisibles-color: var(--coral-reef-invisibles);

@@ -26,6 +26,7 @@
     --coral-reef-member: #006a3a;
     --coral-reef-other-member: #006073;
     --coral-reef-selection: #b3d7ff;
+    --coral-reef-selection-match: rgba(255, 176, 0, 0.3);
     --coral-reef-caret: #007aff;
     --coral-reef-active-line: #d9f1ee;
     --coral-reef-inline-code-background: rgba(155, 184, 193, 0.2);
@@ -51,6 +52,7 @@
     --coral-reef-member: #25a8b5;
     --coral-reef-other-member: #1eae8b;
     --coral-reef-selection: #3f638b;
+    --coral-reef-selection-match: rgba(255, 191, 71, 0.3);
     --coral-reef-caret: #007aff;
     --coral-reef-active-line: #0a3a37;
     --coral-reef-inline-code-background: rgba(67, 120, 180, 0.2);
@@ -66,7 +68,7 @@
   --markedit-caret-color: var(--coral-reef-caret);
   --markedit-selection-background-color: var(--coral-reef-selection);
   --markedit-selection-match-color: var(--coral-reef-text);
-  --markedit-selection-match-background-color: var(--coral-reef-selection);
+  --markedit-selection-match-background-color: var(--coral-reef-selection-match);
   --markedit-search-match-color: var(--coral-reef-text);
   --markedit-search-match-background-color: var(--coral-reef-active-line);
   --markedit-search-match-outline: 1px solid var(--coral-reef-keyword);
